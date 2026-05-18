@@ -1,8 +1,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=RamMohanKavuri&color=0e75b6&style=flat)
 ## 📊 GitHub Stats
 
-![Ram Mohan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RamMohanKavuri&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RamMohanKavuri&layout=compact&theme=tokyonight&hide_border=true)
+![Ram Mohan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RamMohanKavuri&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RamMohanKavuri&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800)
 [![GitHub Streak](https://streak-stats.demolab.com?user=RamMohanKavuri&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 ## 🔧 Tech Stack
 
