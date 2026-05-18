@@ -1,3 +1,4 @@
+![Profile Views](https://komarev.com/ghpvc/?username=RamMohanKavuri&color=0e75b6&style=flat)
 # Hey, I'm Ram Mohan 👋
 
 I build systems that are reliable, automated, and production-ready — not just side projects that live in a README.
