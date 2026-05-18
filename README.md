@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Ram Mohan 👋
 
-<!--
-**RamMohanKavuri/RamMohanKavuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build systems that are reliable, automated, and production-ready — not just side projects that live in a README.
 
-Here are some ideas to get you started:
+Currently focused on **Cloud-Native DevOps** and **Backend Engineering** — containerized deployments, CI/CD pipelines, and distributed systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 What I Work With
+
+**Backend:** Python · FastAPI · PostgreSQL · MongoDB · Redis  
+**DevOps:** Docker · GitHub Actions · Linux · Bash  
+**Currently Learning:** Kubernetes · AWS · Terraform
+
+---
+
+## 🚀 Featured Project
+
+### [Incident Management System](https://github.com/RamMohanKavuri/incident-management-system)
+Mission-critical system with real-time signal ingestion, state machine workflow, and RCA management.  
+Built with: **FastAPI · PostgreSQL · MongoDB · Redis · React**
+
+---
+
+## 📫 Let's Connect
+
+- LinkedIn: https://www.linkedin.com/in/ram-mohan-kavuri-489884259/
+- Email: rammohankavuri430@gmail.com
+- Open to: **DevOps roles · Backend Engineering · Remote opportunities**
